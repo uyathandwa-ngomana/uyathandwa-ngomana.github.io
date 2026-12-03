@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153a35">
+  <meta name="description" content="Uyathandwa Ngomana's Project Presentation 3 portfolio, evidence and reflections.">
+  <title>Uyathandwa Ngomana | Project Presentation 3 Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1c2927;
+      --muted: #52635f;
+      --brand: #153a35;
+      --brand-light: #e7f0ed;
+      --line: #dce5e1;
+      --paper: #ffffff;
+      --page: #f3f6f4;
+      --accent: #c1844d;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--page);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .hero {
+      padding: clamp(2.5rem, 7vw, 5.5rem) 1.25rem 3rem;
+      color: #fff;
+      background: linear-gradient(130deg, #153a35, #285a50);
+    }
+
+    .hero-inner,
+    main,
+    footer {
+      width: min(100% - 2rem, 1080px);
+      margin-inline: auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 .65rem;
+      color: #d8e6e1;
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      color: var(--brand);
+      line-height: 1.25;
+      text-wrap: pretty;
+    }
+
+    .hero h1 {
+      max-width: 800px;
+      margin: 0;
+      color: #fff;
+      font-size: clamp(2.1rem, 5vw, 3.75rem);
+      letter-spacing: -.035em;
+    }
+
+    .hero .subtitle {
+      margin: .8rem 0 0;
+      color: #e2ece8;
+      font-size: clamp(1.05rem, 2vw, 1.3rem);
+    }
+
+    main {
+      padding-block: 2rem 4rem;
+    }
+
+    .overview,
+    .portfolio-section,
+    .repository-evidence {
+      margin-block: 1.5rem;
+      padding: clamp(1.25rem, 3vw, 2.25rem);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--paper);
+      box-shadow: 0 8px 26px rgb(21 58 53 / 5%);
+    }
+
+    .overview h2,
+    .repository-evidence h2 {
+      margin-top: 0;
+      font-size: clamp(1.45rem, 3vw, 1.9rem);
+    }
+
+    .overview h3 {
+      margin-top: 1.75rem;
+      font-size: 1.2rem;
+    }
+
+    .student-details {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: .75rem 1.5rem;
+      margin: 1.25rem 0 1.75rem;
+    }
+
+    .student-details p {
+      margin: 0;
+      padding: .8rem 1rem;
+      border-radius: 10px;
+      background: var(--page);
+    }
+
+    .project-links {
+      overflow-wrap: anywhere;
+      color: var(--muted);
+    }
+
+    .project-links p {
+      margin: .35rem 0;
+    }
+
+    .video-frame {
+      width: min(100%, 760px);
+      margin: 1.25rem 0 0;
+    }
+
+    .video-frame video,
+    .repository-evidence img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #101715;
+    }
+
+    figcaption {
+      margin-top: .55rem;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .portfolio-section {
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin: 0;
+      padding: 1.4rem clamp(1.25rem, 3vw, 2.25rem);
+      border-bottom: 1px solid var(--line);
+      background: var(--brand-light);
+      font-size: clamp(1.35rem, 3vw, 1.75rem);
+    }
+
+    .section-number {
+      display: grid;
+      flex: 0 0 2.35rem;
+      width: 2.35rem;
+      height: 2.35rem;
+      place-items: center;
+      border-radius: 50%;
+      color: white;
+      background: var(--brand);
+      font-size: 1rem;
+    }
+
+    .section-content {
+      padding: clamp(1.25rem, 3vw, 2.25rem);
+    }
+
+    .section-content h1 {
+      margin-top: 0;
+      font-size: 1.35rem;
+    }
+
+    .section-content h2 {
+      margin-top: 2rem;
+      padding-top: .25rem;
+      font-size: 1.3rem;
+    }
+
+    .section-content h3 {
+      margin-top: 1.5rem;
+      font-size: 1.1rem;
+    }
+
+    .section-content h4 {
+      margin-top: 1.25rem;
+      font-size: 1rem;
+    }
+
+    .section-content p,
+    .section-content ul,
+    .section-content ol,
+    .section-content blockquote {
+      max-width: 82ch;
+    }
+
+    .section-content li + li {
+      margin-top: .25rem;
+    }
+
+    .section-content blockquote {
+      margin: 1rem 0;
+      padding: .85rem 1.1rem;
+      border-left: 4px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      background: #faf6f1;
+    }
+
+    .table-wrap {
+      max-width: 100%;
+      margin-block: 1.25rem;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      scrollbar-color: #9eada8 transparent;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .94rem;
+    }
+
+    th,
+    td {
+      min-width: 105px;
+      padding: .7rem .8rem;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      color: #fff;
+      background: var(--brand);
+      font-weight: 700;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f7f9f8;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .reflection {
+      margin-top: 2rem;
+      padding: 1.25rem clamp(1rem, 2.5vw, 1.75rem);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      background: #faf6f1;
+    }
+
+    .reflection-label {
+      margin: 0 0 .8rem;
+      color: #805126;
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .reflection .section-content {
+      padding: 0;
+    }
+
+    .reflection .section-content h1 {
+      margin-top: 0;
+    }
+
+    .repository-evidence img {
+      background: white;
+    }
+
+    footer {
+      padding-block: 0 2.5rem;
+      color: var(--muted);
+      font-size: .9rem;
+      text-align: center;
+    }
+
+    .load-error {
+      padding: 1rem;
+      border: 1px solid #b33;
+      border-radius: 8px;
+      color: #742020;
+      background: #fff2f2;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        font-size: 15px;
+      }
+
+      .hero {
+        padding-inline: 1rem;
+      }
+
+      .hero-inner,
+      main,
+      footer {
+        width: min(100% - 1rem, 1080px);
+      }
+
+      .overview,
+      .repository-evidence {
+        border-radius: 13px;
+      }
+
+      .section-heading {
+        align-items: flex-start;
+      }
+
+      th,
+      td {
+        padding: .6rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Industry Placement Portfolio</p>
+      <h1>Uyathandwa Ngomana</h1>
+      <p class="subtitle">Project Presentation 3 (PRP372S)</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="overview" aria-labelledby="student-details-heading">
+      <h2 id="student-details-heading">Student Details</h2>
+      <div class="student-details">
+        <p><strong>Name and Surname:</strong> Uyathandwa Ngomana</p>
+        <p><strong>Student Number:</strong> 231173229</p>
+        <p><strong>Institution:</strong> Cape Peninsula University of Technology</p>
+        <p><strong>Course:</strong> Diploma in ICT Application Development</p>
+        <p><strong>Module:</strong> Project Presentation 3</p>
+        <p><strong>Module Code:</strong> PRP372S</p>
+      </div>
+
+      <h2>Project Overview</h2>
+      <p>This portfolio documents my project work, development activities, testing, and learning experiences. It includes evidence of Agile planning, user stories, backlog management, sprint activities, and reflections on my contributions.</p>
+      <p>I worked on two projects:</p>
+      <ul>
+        <li><strong>ProKonecta</strong> — A services marketplace that connects customers with professionals. Customers can post service requests, compare quotes, communicate with professionals, and manage jobs. Professionals can create profiles, respond to requests, and build their reputation through customer reviews.</li>
+        <li><strong>CommunityPulse AI</strong> — A project I contributed to for approximately one week, focusing on development and testing activities.</li>
+      </ul>
+
+      <h3>ProKonecta</h3>
+      <p>ProKonecta aims to make it easier for customers to find suitable professionals and for professionals to connect with potential customers.</p>
+      <p>My contribution included investigating backend errors and testing how the system works. This helped me understand the importance of backend reliability and checking application behaviour during development.</p>
+
+      <div class="project-links" aria-label="Project references">
+        <h3>Project Links</h3>
+        <p><strong>GitHub Profile:</strong> uyathandwa-ngomana — https://github.com/uyathandwa-ngomana</p>
+        <p><strong>Portfolio Repository:</strong> uyathandwa-ngomana.github.io — https://github.com/uyathandwa-ngomana/uyathandwa-ngomana.github.io</p>
+        <p><strong>Live Portfolio:</strong> uyathandwa-ngomana.github.io — https://uyathandwa-ngomana.github.io/</p>
+      </div>
+
+      <figure class="video-frame">
+        <video controls preload="metadata">
+          <source src="./mock-interview.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+        <figcaption>Mock interview</figcaption>
+      </figure>
+    </section>
+
+    <div id="portfolio-sections" aria-live="polite">
+      <p>Loading portfolio evidence and reflections…</p>
+    </div>
+
+    <section class="repository-evidence" aria-labelledby="repository-heading">
+      <h2 id="repository-heading">GitHub Repository and Portfolio Evidence</h2>
+      <figure>
+        <img src="./Screenshot%202026-10-27%20214542.png" alt="GitHub repository showing the portfolio folders, evidence files, reflections, and README" loading="lazy">
+        <figcaption>GitHub repository showing the portfolio folders, evidence files, reflections, and README.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>Industry Placement GitHub Portfolio · Project Presentation 3 (PRP372S)</p>
+  </footer>
+
+  <script>
+    const portfolioSections = [
+      {
+        title: "Agile Team Charter",
+        evidence: "./Agile-Team-Charter/Evidence.md",
+        reflection: "./Agile-Team-Charter/Reflection.md"
+      },
+      {
+        title: "User Stories and Tasks",
+        evidence: "./User_stories_and_tasks/Evidence.md",
+        reflection: "./User_stories_and_tasks/Reflection.md"
+      },
+      {
+        title: "Product Backlog",
+        evidence: "./Product-Backlog/Evidence.md",
+        reflection: "./Product-Backlog/Reflection.md"
+      },
+      {
+        title: "Sprint Backlog",
+        evidence: "./Sprint_backlog/Evidence.md",
+        reflection: "./Sprint_backlog/Reflection.md"
+      },
+      {
+        title: "Agile Logbook",
+        evidence: "./Agile-Logbook/Evidence.md",
+        reflection: "./Agile-Logbook/Reflection.md"
+      }
+    ];
+
+    function escapeHTML(value) {
+      return value.replace(/[&<>"']/g, character => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        "\"": "&quot;",
+        "'": "&#39;"
+      })[character]);
+    }
+
+    function renderInline(value) {
+      return escapeHTML(value)
+        .replace(/`([^`]+)`/g, "<code>$1</code>")
+        .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+        .replace(/\*([^*]+)\*/g, "<em>$1</em>");
+    }
+
+    function isTableRow(line) {
+      return /^\s*\|.*\|\s*$/.test(line);
+    }
+
+    function tableCells(line) {
+      return line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(cell => cell.trim());
+    }
+
+    function isTableDivider(line) {
+      return isTableRow(line) && tableCells(line).every(cell => /^:?-{3,}:?$/.test(cell));
+    }
+
+    function isNavigationLine(line) {
+      return /Back to portfolio|\[Reflection\]\(|\[View Evidence\]\(/i.test(line);
+    }
+
+    function renderMarkdown(markdown) {
+      const lines = markdown.split(/\r?\n/).filter(line => !isNavigationLine(line));
+      const output = [];
+      let index = 0;
+
+      while (index < lines.length) {
+        const line = lines[index];
+        if (!line.trim()) {
+          index += 1;
+          continue;
+        }
+
+        if (isTableRow(line)) {
+          const rows = [];
+          while (index < lines.length && isTableRow(lines[index])) {
+            if (!isTableDivider(lines[index])) {
+              rows.push(tableCells(lines[index]));
+            }
+            index += 1;
+          }
+          if (rows.length) {
+            const [header, ...body] = rows;
+            output.push('<div class="table-wrap"><table><thead><tr>');
+            output.push(header.map(cell => `<th scope="col">${renderInline(cell)}</th>`).join(""));
+            output.push("</tr></thead><tbody>");
+            output.push(body.map(row => `<tr>${header.map((_, cellIndex) => `<td>${renderInline(row[cellIndex] || "")}</td>`).join("")}</tr>`).join(""));
+            output.push("</tbody></table></div>");
+          }
+          continue;
+        }
+
+        const heading = line.match(/^(#{1,6})\s+(.+)$/);
+        if (heading) {
+          const level = Math.min(heading[1].length + 1, 6);
+          output.push(`<h${level}>${renderInline(heading[2])}</h${level}>`);
+          index += 1;
+          continue;
+        }
+
+        if (/^\s*---+\s*$/.test(line)) {
+          output.push("<hr>");
+          index += 1;
+          continue;
+        }
+
+        const quote = line.match(/^\s*>\s?(.*)$/);
+        if (quote) {
+          const quotedLines = [];
+          while (index < lines.length) {
+            const match = lines[index].match(/^\s*>\s?(.*)$/);
+            if (!match) break;
+            quotedLines.push(match[1]);
+            index += 1;
+          }
+          output.push(`<blockquote><p>${renderInline(quotedLines.join(" "))}</p></blockquote>`);
+          continue;
+        }
+
+        const listItem = line.match(/^\s*([-*+]|\d+\.)\s+(.+)$/);
+        if (listItem) {
+          const ordered = /^\d/.test(listItem[1]);
+          const items = [];
+          while (index < lines.length) {
+            const match = lines[index].match(/^\s*([-*+]|\d+\.)\s+(.+)$/);
+            if (!match || /^\d/.test(match[1]) !== ordered) break;
+            items.push(`<li>${renderInline(match[2])}</li>`);
+            index += 1;
+          }
+          output.push(`<${ordered ? "ol" : "ul"}>${items.join("")}</${ordered ? "ol" : "ul"}>`);
+          continue;
+        }
+
+        const paragraph = [line.trim()];
+        index += 1;
+        while (index < lines.length && lines[index].trim()
+          && !isTableRow(lines[index])
+          && !/^(#{1,6})\s+/.test(lines[index])
+          && !/^\s*---+\s*$/.test(lines[index])
+          && !/^\s*>/.test(lines[index])
+          && !/^\s*([-*+]|\d+\.)\s+/.test(lines[index])) {
+          paragraph.push(lines[index].trim());
+          index += 1;
+        }
+        output.push(`<p>${renderInline(paragraph.join(" "))}</p>`);
+      }
+
+      return output.join("\n");
+    }
+
+    async function loadSource(path) {
+      const response = await fetch(path);
+      if (!response.ok) {
+        throw new Error(`Could not load ${path} (HTTP ${response.status}).`);
+      }
+      return response.text();
+    }
+
+    async function renderPortfolio() {
+      const container = document.getElementById("portfolio-sections");
+      try {
+        const sections = await Promise.all(portfolioSections.map(async (section, index) => {
+          const [evidence, reflection] = await Promise.all([
+            loadSource(section.evidence),
+            loadSource(section.reflection)
+          ]);
+          return `<section class="portfolio-section" aria-labelledby="section-${index + 1}-heading">
+            <h2 class="section-heading" id="section-${index + 1}-heading">
+              <span class="section-number" aria-hidden="true">${index + 1}</span>
+              <span>${escapeHTML(section.title)}</span>
+            </h2>
+            <div class="section-content">${renderMarkdown(evidence)}</div>
+            <div class="reflection">
+              <p class="reflection-label">Reflection</p>
+              <div class="section-content">${renderMarkdown(reflection)}</div>
+            </div>
+          </section>`;
+        }));
+        container.innerHTML = sections.join("");
+      } catch (error) {
+        container.innerHTML = `<p class="load-error" role="alert">${escapeHTML(error.message)}</p>`;
+      }
+    }
+
+    renderPortfolio();
+  </script>
+</body>
+</html>
